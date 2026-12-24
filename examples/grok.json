@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "navigam": {
+      "url": "https://navigam-travel-pilot.vercel.app/api/mcp?agent=grok"
+    }
+  }
+}

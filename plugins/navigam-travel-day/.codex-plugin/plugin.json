@@ -1,0 +1,7 @@
+{
+  "name": "navigam-travel-day",
+  "version": "0.30.0",
+  "description": "Plan walking days and multi-city trips. Adapt stops to interests, delays, closures and rain. Optional rates. Read only.",
+  "mcpServers": "./codex-mcp.json",
+  "skills": "./skills/"
+}

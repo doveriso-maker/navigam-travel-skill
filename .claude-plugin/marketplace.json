@@ -1,0 +1,14 @@
+{
+  "name": "navigam-travel",
+  "owner": {
+    "name": "NAVIGAM"
+  },
+  "plugins": [
+    {
+      "name": "navigam-travel-day",
+      "description": "Plan walking days, multi-city routes, weather alternatives and shared costs. No bookings.",
+      "source": "./plugins/navigam-travel-day"
+    }
+  ],
+  "description": "Public travel planning tools by NAVIGAM."
+}

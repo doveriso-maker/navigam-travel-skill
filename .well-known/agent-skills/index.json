@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "navigam-day-preview",
+      "description": "Plan walking days and multi-city trips with sights, meals and maps. Choose and reorder stops for interests, rain, delays or closures using supplied walking estimates. Optional dated hotel and tour searches. Read only. No personal data.",
+      "type": "skill-md",
+      "url": "https://navigam-travel-pilot.vercel.app/SKILL.md",
+      "digest": "sha256:ca375e36b8bd8edb410b70b5948b895ffcd2c76017782452cca4f3a0b56f3943"
+    }
+  ]
+}

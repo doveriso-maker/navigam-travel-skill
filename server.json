@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.vercel.navigam-travel-pilot/navigam",
+  "title": "NAVIGAM Travel Day",
+  "description": "Plan walking days and multi-city trips. Adapt stops to interests, delays, closures and rain. Optional rates. Read only.",
+  "websiteUrl": "https://navigam-travel-pilot.vercel.app/",
+  "version": "0.30.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://navigam-travel-pilot.vercel.app/api/mcp"
+    }
+  ]
+}

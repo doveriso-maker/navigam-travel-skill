@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "navigam": {
+      "type": "http",
+      "url": "https://navigam-travel-pilot.vercel.app/api/mcp?agent=copilot"
+    }
+  }
+}
